@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "dotenv": "^10.0.0",
+    "mangodb": "^1.0.0",
+    "mongodb": "^7.4.0",
+    "swagger-ui-dist": "^5.32.9"
+  }
+}
